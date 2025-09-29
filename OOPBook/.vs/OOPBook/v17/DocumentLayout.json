@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\c\u002B\u002B\\ModernGit\\ModernCpp\\OOPBook\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{04B4FC87-72D8-441C-A20F-552DCE819190}|OOPBook\\OOPBook.vcxproj|F:\\c\u002B\u002B\\ModernGit\\ModernCpp\\OOPBook\\OOPBook\\OOPBook.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{04B4FC87-72D8-441C-A20F-552DCE819190}|OOPBook\\OOPBook.vcxproj|solutionrelative:OOPBook\\OOPBook.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04B4FC87-72D8-441C-A20F-552DCE819190}|OOPBook\\OOPBook.vcxproj|F:\\c\u002B\u002B\\ModernGit\\ModernCpp\\OOPBook\\OOPBook\\Employee.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{04B4FC87-72D8-441C-A20F-552DCE819190}|OOPBook\\OOPBook.vcxproj|solutionrelative:OOPBook\\Employee.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04B4FC87-72D8-441C-A20F-552DCE819190}|OOPBook\\OOPBook.vcxproj|F:\\c\u002B\u002B\\ModernGit\\ModernCpp\\OOPBook\\OOPBook\\Date.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{04B4FC87-72D8-441C-A20F-552DCE819190}|OOPBook\\OOPBook.vcxproj|solutionrelative:OOPBook\\Date.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04B4FC87-72D8-441C-A20F-552DCE819190}|OOPBook\\OOPBook.vcxproj|F:\\c\u002B\u002B\\ModernGit\\ModernCpp\\OOPBook\\OOPBook\\Date.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{04B4FC87-72D8-441C-A20F-552DCE819190}|OOPBook\\OOPBook.vcxproj|solutionrelative:OOPBook\\Date.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04B4FC87-72D8-441C-A20F-552DCE819190}|OOPBook\\OOPBook.vcxproj|F:\\c\u002B\u002B\\ModernGit\\ModernCpp\\OOPBook\\OOPBook\\Employee.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{04B4FC87-72D8-441C-A20F-552DCE819190}|OOPBook\\OOPBook.vcxproj|solutionrelative:OOPBook\\Employee.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Date.cpp",
+              "DocumentMoniker": "F:\\c\u002B\u002B\\ModernGit\\ModernCpp\\OOPBook\\OOPBook\\Date.cpp",
+              "RelativeDocumentMoniker": "OOPBook\\Date.cpp",
+              "ToolTip": "F:\\c\u002B\u002B\\ModernGit\\ModernCpp\\OOPBook\\OOPBook\\Date.cpp",
+              "RelativeToolTip": "OOPBook\\Date.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-28T23:39:35.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Date.h",
+              "DocumentMoniker": "F:\\c\u002B\u002B\\ModernGit\\ModernCpp\\OOPBook\\OOPBook\\Date.h",
+              "RelativeDocumentMoniker": "OOPBook\\Date.h",
+              "ToolTip": "F:\\c\u002B\u002B\\ModernGit\\ModernCpp\\OOPBook\\OOPBook\\Date.h",
+              "RelativeToolTip": "OOPBook\\Date.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-27T18:33:53.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Employee.cpp",
+              "DocumentMoniker": "F:\\c\u002B\u002B\\ModernGit\\ModernCpp\\OOPBook\\OOPBook\\Employee.cpp",
+              "RelativeDocumentMoniker": "OOPBook\\Employee.cpp",
+              "ToolTip": "F:\\c\u002B\u002B\\ModernGit\\ModernCpp\\OOPBook\\OOPBook\\Employee.cpp",
+              "RelativeToolTip": "OOPBook\\Employee.cpp",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-27T17:36:39.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Employee.h",
+              "DocumentMoniker": "F:\\c\u002B\u002B\\ModernGit\\ModernCpp\\OOPBook\\OOPBook\\Employee.h",
+              "RelativeDocumentMoniker": "OOPBook\\Employee.h",
+              "ToolTip": "F:\\c\u002B\u002B\\ModernGit\\ModernCpp\\OOPBook\\OOPBook\\Employee.h",
+              "RelativeToolTip": "OOPBook\\Employee.h",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAiwBkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-27T17:25:43.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OOPBook.cpp",
+              "DocumentMoniker": "F:\\c\u002B\u002B\\ModernGit\\ModernCpp\\OOPBook\\OOPBook\\OOPBook.cpp",
+              "RelativeDocumentMoniker": "OOPBook\\OOPBook.cpp",
+              "ToolTip": "F:\\c\u002B\u002B\\ModernGit\\ModernCpp\\OOPBook\\OOPBook\\OOPBook.cpp",
+              "RelativeToolTip": "OOPBook\\OOPBook.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-27T17:23:00.522Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
